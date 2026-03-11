@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>App de Botões</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#4facfe,#00f2fe);
+    text-align:center;
+    padding-top:100px;
+}
+
+h1{
+    color:white;
+    margin-bottom:40px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+button{
+    padding:15px 30px;
+    border:none;
+    border-radius:12px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    color:white;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+.btn1{background:#ff4d4d;}
+.btn2{background:#ff914d;}
+.btn3{background:#ffd24d;}
+.btn4{background:#4dff88;}
+.btn5{background:#4da6ff;}
+.btn6{background:#b84dff;}
+</style>
+
+</head>
+<body>
+
+<h1>Escolha um botão</h1>
+
+<div class="container">
+<button class="btn1" onclick="ir()">Botão 1</button>
+<button class="btn2" onclick="ir()">Botão 2</button>
+<button class="btn3" onclick="ir()">Botão 3</button>
+<button class="btn4" onclick="ir()">Botão 4</button>
+<button class="btn5" onclick="ir()">Botão 5</button>
+<button class="btn6" onclick="ir()">Botão 6</button>
+</div>
+
+<script>
+function ir(){
+    window.location.href = "pagina.html";
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Página</title>
+
+<style>
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:black;
+    color:white;
+    font-family:Arial;
+    font-size:60px;
+}
+</style>
+
+</head>
+<body>
+
+RAFA É GAY
+
+</body>
+</html>
